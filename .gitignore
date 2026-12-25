@@ -1,0 +1,138 @@
+# ---------------------------------------------------------------------------
+# Local tooling and Spec Kit state
+# ---------------------------------------------------------------------------
+# Agent/editor tooling state (keep local; do not publish by default)
+/.opencode/
+
+# Spec Kit commands, templates, scripts, and working state (keep local by default)
+# decompose/ and memory/ are explicitly re-included below so their project
+# artifacts are published.
+/.specify/*
+!/.specify/decompose/
+!/.specify/memory/
+!/.specify/presets/
+
+
+# ---------------------------------------------------------------------------
+# Python / FastAPI backend
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Test, coverage, and linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.tox/
+.nox/
+.hypothesis/
+
+
+# ---------------------------------------------------------------------------
+# Frontend / Node
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+playwright-report/
+test-results/
+blob-report/
+
+
+# ---------------------------------------------------------------------------
+# Environment, secrets, and credentials
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# ---------------------------------------------------------------------------
+# Local runtime data, storage, and logs
+# ---------------------------------------------------------------------------
+/uploads/
+/storage/
+/data/
+/volumes/
+/logs/
+/tmp/
+/pgdata/
+/qdrant_storage/
+
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Local Docker overrides
+docker-compose.override.yml
+
+
+# ---------------------------------------------------------------------------
+# OS and editor files
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.tmp
+
+
+# ---------------------------------------------------------------------------
+# Optional public allowlist
+# ---------------------------------------------------------------------------
+# .specify/decompose/ and .specify/memory/ are published by the active rules
+# above. To publish another .specify folder later, add its negation beside
+# them, for example:
+#   !/.specify/templates/
+#   !/.specify/workflows/
+#
+# .opencode/ remains local. To publish selected agent files later, uncomment
+# and adapt these patterns (or stage a single file with `git add -f <path>`):
+#
+# !/.opencode/
+# /.opencode/*
+# !/.opencode/commands/
+# /.opencode/commands/*
+# !/.opencode/commands/speckit.specify.md
